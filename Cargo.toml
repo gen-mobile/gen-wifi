@@ -4,9 +4,10 @@ version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
 description = "gen's side of joining a protected Wi-Fi network: WPA2 and WPA3 keys, and nothing older"
+repository = "https://github.com/chigichan24/gen-wifi"
 publish = false
 
-# What no radio is needed for (docs/wifi.md): choosing how to join a network
+# What no radio is needed for (https://github.com/chigichan24/gen/blob/main/docs/wifi.md): choosing how to join a network
 # from what it announces, and the handshake that gives both sides fresh keys.
 # WEP, WPA's TKIP and open networks cannot be asked for.
 
