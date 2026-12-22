@@ -1,0 +1,18 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: Tests, and a build without std
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the bare-metal target
+        run: rustup target add aarch64-unknown-none
+      - name: Test
+        run: cargo test --locked
+      - name: Build without std
+        run: cargo build --locked --target aarch64-unknown-none
