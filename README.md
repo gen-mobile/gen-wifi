@@ -1,6 +1,6 @@
 # gen-wifi
 
-How [gen](https://github.com/chigichan24/gen), a mobile OS that generates
+How [gen](https://github.com/gen-mobile/gen), a mobile OS that generates
 what it needs, joins a protected Wi-Fi network: everything a radio is not
 needed for. It is a Rust crate without `std` that runs in gen's kernel.
 
@@ -28,9 +28,9 @@ let step = handshake.receive(frame)?;               // what to answer, which key
 ```
 
 The radio is the caller's. gen's driver for the Pixel 8's chip (BCM4398) is
-[kernel/src/zuma_wifi.rs](https://github.com/chigichan24/gen/blob/main/kernel/src/zuma_wifi.rs)
+[kernel/src/zuma_wifi.rs](https://github.com/gen-mobile/gen/blob/main/kernel/src/zuma_wifi.rs)
 and stays with the kernel it depends on;
-[docs/wifi.md](https://github.com/chigichan24/gen/blob/main/docs/wifi.md)
+[docs/wifi.md](https://github.com/gen-mobile/gen/blob/main/docs/wifi.md)
 tells how it works and what happened on a real phone.
 
 ## Checks
