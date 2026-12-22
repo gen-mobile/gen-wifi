@@ -1,0 +1,4 @@
+# The repository root's config builds for the kernel's target; these checks
+# run on the host.
+[build]
+target = "host-tuple"
